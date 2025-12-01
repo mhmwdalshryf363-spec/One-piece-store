@@ -1,0 +1,28 @@
+one-piece-store/
+├── public/
+│   ├── css/
+│   │   └── styles.css
+│   ├── js/
+│   │   └── app.js
+│   └── images/  # Place product images here
+├── views/
+│   ├── home.html
+│   ├── product.html
+│   ├── cart.html
+│   ├── checkout.html
+│   └── admin.html
+├── routes/
+│   ├── index.js
+│   ├── products.js
+│   ├── orders.js
+│   └── admin.js
+├── models/
+│   ├── Product.js
+│   └── Order.js
+├── config/
+│   └── database.js
+├── middleware/
+│   └── auth.js
+├── app.js
+├── package.json
+└── README.md

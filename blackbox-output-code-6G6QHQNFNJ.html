@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الدفع - One Piece Store</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>One Piece Store</h1>
+  </header>
+  <main>
+    <h2>تأكيد الطلب</h2>
+    <form action="/orders/place" method="POST">
+      <input type="text" name="customerName" placeholder="الاسم" required>
+      <input type="tel" name="phone" placeholder="رقم الهاتف" required>
+      <input type="text" name="city" placeholder="المدينة" required>
+      <textarea name="address" placeholder="العنوان الكامل" required></textarea>
+      <input type="text" name="product" placeholder="المنتج" required>
+      <input type="number" name="quantity" placeholder="الكمية" required>
+      <input type="text" name="coupon" placeholder="كود الخصم">
+      <p>المجموع: <span id="total">0</span> ج.م</p>
+      <button type="submit">تأكيد الطلب</button>
+    </form>
+  </main>
+  <footer>
+    <p>Developed by: ELMNSY<br>Phone: 01551301299</p>
+  </footer>
+  <script src="/js/app.js"></script>
+</body>
+</html>

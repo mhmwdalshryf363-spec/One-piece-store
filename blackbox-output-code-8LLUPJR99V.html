@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= product.name %> - One Piece Store</title>
+  <meta name="description" content="<%= product.description %>">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>One Piece Store</h1>
+  </header>
+  <main>
+    <div class="product-detail">
+      <img src="/images/<%= product.image %>" alt="<%= product.name %>">
+      <h2><%= product.name %></h2>
+      <p><%= product.description %></p>
+      <div class="badges">
+        <span class="badge discount">خصم <%= product.discount %>%</span>
+        <span class="badge shipping">شحن مجاني</span>
+        <span class="badge cod">الدفع عند الاستلام</span>
+      </div>
+      <div class="rating">★★★★★</div>
+      <p>السعر: <span class="old-price"><%= product.oldPrice %> ج.م</span> <span class="new-price"><%= product.newPrice %> ج.م</span></p>
+      <div class="quantity">
+        <button onclick="changeQty(-1)">-</button>
+        <span id="qty">1</span>
+        <button onclick="changeQty(1)">+</button>
+      </div>
+      <button class="cta">اطلب الآن</button>
+      <form id="checkout-form">
+        <input type="text" placeholder="الاسم" required>
+        <input type="tel" placeholder="رقم الهاتف" required>
+        <input type="text" placeholder="المدينة" required>
+        <textarea placeholder="العنوان الكامل" required></textarea>
+        <input type="text" placeholder="كود الخصم (اختياري)">
+        <p>المجموع: <span id="total"><%= product.newPrice %></span> ج.م</p>
+        <button type="submit">تأكيد الطلب</button>
+      </form>
+    </div>
+  </main>
+  <footer>
+    <p>Developed by: ELMNSY<br>Phone: 01551301299</p>
+  </footer>
+  <script src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One Piece Store - الرئيسية</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>One Piece Store</h1> <!-- Logo placeholder -->
+  </header>
+  <main>
+    <div class="products">
+      <% products.forEach(product => { %>
+        <div class="product-card">
+          <img src="/images/<%= product.image %>" alt="<%= product.name %>">
+          <h2><%= product.name %></h2>
+          <p><%= product.description %></p>
+          <p>السعر: <span class="old-price"><%= product.oldPrice %> ج.م</span> <span class="new-price"><%= product.newPrice %> ج.م</span></p>
+          <a href="/product/<%= product._id %>">عرض المنتج</a>
+        </div>
+      <% }); %>
+    </div>
+  </main>
+  <footer>
+    <p>Developed by: ELMNSY<br>Phone: 01551301299</p>
+  </footer>
+</body>
+</html>
